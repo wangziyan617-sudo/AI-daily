@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 · 2026-12-17</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "SF Pro Display", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    min-height: 100vh;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #f0f6fc;
+    margin-bottom: 6px;
+  }
+  header .meta {
+    font-size: 13px;
+    color: #8b949e;
+  }
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, #30363d, transparent);
+    margin: 28px 0;
+  }
+  .item {
+    padding: 18px 0;
+    border-bottom: 1px solid #21262d;
+  }
+  .item:last-of-type { border-bottom: none; }
+  .item-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .item-num {
+    font-size: 15px;
+    font-weight: 700;
+    color: #8b949e;
+    min-width: 28px;
+  }
+  .item-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #58a6ff;
+    text-decoration: none;
+    flex: 1;
+    line-height: 1.4;
+  }
+  .item-title:hover { color: #79c0ff; text-decoration: underline; }
+  .item-source {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .item-analysis {
+    font-size: 13.5px;
+    color: #8b949e;
+    line-height: 1.7;
+    padding-left: 38px;
+  }
+  .stats {
+    margin-top: 40px;
+    padding: 20px 24px;
+    background: #161b22;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+    font-size: 13px;
+    color: #8b949e;
+  }
+  .stats strong { color: #e6edf3; }
+  footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 12px;
+    color: #484f58;
+  }
+  footer a { color: #484f58; text-decoration: none; }
+  footer a:hover { color: #8b949e; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🤖 AI 日报</h1>
+    <div class="meta">2026-12-17 · 由 MiniMax M2.7 精选 · 工作日 10:00 自动更新</div>
+  </header>
+
+  <div class="divider"></div>
+
+
+        <div class="item">
+            <div class="item-header">
+                <span class="item-num">1.</span>
+                <a class="item-title" href="https://arxiv.org/abs/2612.27211v1" target="_blank">Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design</a>
+                <span class="item-source" style="background:#8b5cf622;color:#8b5cf6;border:1px solid #8b5cf644">🔬 AI底层技术</span>
+            </div>
+            <div class="item-analysis">💡 研究针对 AI agent 设计电路板后缺少自动验证机制的问题，提出利用单元测试和器件 datasheet 约束检查设计修改。对业务分析师而言，这说明 AI 驱动的硬件设计需要配套可验证的反馈闭环，不能只依赖生成结果。</div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-num">2.</span>
+                <a class="item-title" href="https://arxiv.org/abs/2612.27099v1" target="_blank">Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations</a>
+                <span class="item-source" style="background:#8b5cf622;color:#8b5cf6;border:1px solid #8b5cf644">🔬 AI底层技术</span>
+            </div>
+            <div class="item-analysis">💡 论文将隐式神经表示扩展到四维图像配准，通过时间条件化位移场网络提升图像序列处理效率。该技术可为动态影像分析、变化监测等场景提供更高效的基础能力，业务分析师可关注其在时序数据处理中的应用潜力。</div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-num">3.</span>
+                <a class="item-title" href="https://arxiv.org/abs/2612.27085v1" target="_blank">Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering</a>
+                <span class="item-source" style="background:#8b5cf622;color:#8b5cf6;border:1px solid #8b5cf644">🔬 AI底层技术</span>
+            </div>
+            <div class="item-analysis">💡 研究提出越南语 citation-grounded question answering 基准 ViOMuRe，用于检验模型生成陈述是否真正得到其引用材料的支持。对业务分析师而言，评估 AI 报告时应增加引文与结论的一致性检查，避免形成看似有依据但实际未被支持的判断。</div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-num">4.</span>
+                <a class="item-title" href="https://arxiv.org/abs/2612.27227v1" target="_blank">Sampling a Language Model by Perturbing Its Weights</a>
+                <span class="item-source" style="background:#8b5cf622;color:#8b5cf6;border:1px solid #8b5cf644">🔬 AI底层技术</span>
+            </div>
+            <div class="item-analysis">💡 论文探索不只通过 token 空间采样，而是通过扰动模型权重来生成语言模型输出。该方法为模型多样化、生成控制和模型行为研究提供了新路径，业务分析师可将其视为评估不同输出分布与模型稳定性的潜在技术方向。</div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-num">5.</span>
+                <a class="item-title" href="https://arxiv.org/abs/2612.27012v1" target="_blank">Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work</a>
+                <span class="item-source" style="background:#3b82f622;color:#3b82f6;border:1px solid #3b82f644">🛠 AI工具应用</span>
+            </div>
+            <div class="item-analysis">💡 研究利用大语言模型总结学习者的自然语言知识状态，并预测其后续学习表现。该方法可将非结构化的学习过程转化为可用于分析和预测的状态描述，为业务分析师设计教育类 AI 产品和用户分层提供参考。</div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-num">6.</span>
+                <a class="item-title" href="https://arxiv.org/abs/2612.26972v1" target="_blank">StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents</a>
+                <span class="item-source" style="background:#3b82f622;color:#3b82f6;border:1px solid #3b82f644">🛠 AI工具应用</span>
+            </div>
+            <div class="item-analysis">💡 研究提出 StatValidBench，用于评估数据分析 agent 的统计结论是否得到其分析过程和结果支持，而不是仅关注代码是否执行成功。业务分析师在使用 AI 进行数据分析时，应同步核验统计推导、假设和结论之间的证据链。</div>
+        </div>
+
+  <div class="stats">
+    📊 今日精选 <strong>6 条</strong>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    来源分布: 公众号 6
+  </div>
+
+  <footer>
+    数据来源：量子位 · 机器之心 · 36氪 · 通往AGI之路 · 数字生命卡兹克 · arXiv · 搜狗微信
+  </footer>
+</div>
+</body>
+</html>
